@@ -1,0 +1,8 @@
+*.wad
+*.xdelta
+work/
+out/
+__pycache__/
+.sentry-native/
+venv/
+work
