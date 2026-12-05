@@ -60,3 +60,12 @@ tools/make_patch.sh
 | `tools/regionfree.py` | Region free and fakesigned TMD |
 
 No game data is included in this repository; you need your own copy of the game.
+
+Copyright (c) 2026 quatric
+
+
+---
+
+## Contact
+
+- Discord: https://discord.gg/GDsUqK498S
